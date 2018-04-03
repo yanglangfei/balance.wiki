@@ -1,4 +1,4 @@
-下载nginx
+下载nginx <br>
 http://nginx.org/en/download.html
 
 安装 nginx
