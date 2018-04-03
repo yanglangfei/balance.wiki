@@ -1,4 +1,4 @@
-<h3>Nginx的信号控制：</h3><br>
+<h3>Nginx的信号控制：</h3>
 TERM, INT     直接杀死进程（粗暴）<br>
 QUIT          优雅的关闭进程,即等请求结束后再关闭<br>
 HUP           改变配置文件,平滑的重读配置文件   相当于 nginx -s reload  <br>  
