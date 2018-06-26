@@ -13,3 +13,15 @@ window :直接解压到安装路径
 <br>
 重新加载配置<br>
 nginx -s reload
+<br>
+https://blog.csdn.net/linfanhehe/article/details/51964868
+<br>
+Nginx 负载均衡显示的是Tomcat端口
+ location / {  
+         proxy_pass http://localhost:8080 ;  
+           proxy_set_header Host $host:80;  
+        proxy_set_header X-Real-IP $remote_addr;  
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;  
+        proxy_set_header Via "nginx";  
+        port_in_redirect off;  
+        }  
